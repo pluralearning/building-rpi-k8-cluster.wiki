@@ -5,8 +5,15 @@
 -------
 
 
+### dhcpcd.conf for static IP :
+--------
+
 ### Installing on RPi:
 ---------
+
+### Editing the known hosts on control plane:
+---------
+
 
 ### Joining the worker node:
 --------
